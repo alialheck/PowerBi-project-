@@ -91,6 +91,6 @@ This project demonstrates practical experience with:
 
 ## Author
 
-**Bushra Alheck**
+**Ali Alheck**
 
 Data & AI enthusiast with an interest in data analytics, machine learning, and building interactive data-driven solutions.
